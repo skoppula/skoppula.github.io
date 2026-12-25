@@ -2,11 +2,10 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse,#fffdf6,#e5e3db);color:#203930;font:14px system-ui;overflow:hidden}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}header,footer,nav,.row,#tools,#move{display:flex;align-items:center;gap:6px}header,footer,#tools,#move,#hint{position:fixed;z-index:3}header,footer{left:3%;right:3%;justify-content:space-between}header{top:22px}footer{bottom:22px}h1{font:normal 29px Georgia;margin:0 0 5px;letter-spacing:-1px}small{font:bold 10px system-ui;letter-spacing:1.7px;text-transform:uppercase}button,select,nav,aside{background:#fffef8;color:inherit;border:none;border-radius:10px;box-shadow:0 3px 16px #39301c12,0 0 0 1px #37342314}button,select{cursor:pointer;font:550 13px system-ui;padding:11px 14px;white-space:nowrap}button:hover,select:hover{background:#e3e9dd}nav{padding:4px;gap:1px}nav button{box-shadow:none}button.on{background:#204c40;color:white}#tools{right:3%;top:42%;flex-direction:column}#tools button,#move button{font-size:21px;width:42px;height:42px;padding:0}#hint{bottom:85px;left:50%;transform:translateX(-50%);font-size:12px;color:#485950;white-space:nowrap;text-shadow:0 0 4px white}#pins button{position:absolute;transform:translate(-50%,-50%);font-size:12px;padding:7px 11px;border-radius:20px;background:#fffef9ed;box-shadow:0 2px 9px #261c1338}#pins button:hover{background:#234a3f;color:white}#pins span{display:block;font-size:10px;font-weight:400}aside{position:fixed;left:3%;top:15%;width:min(370px,41vw);padding:10px;z-index:6}aside img{width:100%;max-height:61vh;object-fit:contain;display:block;margin:9px auto}aside .row{justify-content:space-between}aside p{line-height:1.55}#move{bottom:90px;left:3%}[hidden]{display:none!important}#planMode{width:min(520px,89vw);top:3vh}#planMode img{max-height:84vh}
 @media(max-width:850px){header,footer{flex-wrap:wrap;gap:10px}h1{font-size:22px}button,select{font-size:11px;padding:9px}header{top:10px}footer{bottom:10px}#hint{display:none}#pins button{font-size:10px;padding:5px}#pins span{display:none}nav{order:3}aside{width:min(340px,85vw)}#move{bottom:110px}}
-.walking header>div:first-child,.walking #hint{background:#fffef8da;padding:8px 14px;border-radius:10px}.walking h1{font-size:21px}.walking small{display:none}@media(max-width:850px){.walking header>div:first-child{display:none}} header .identity{display:flex;align-items:center;gap:10px}.identity svg{width:52px;height:56px;flex:none}.walking .identity svg{width:35px;height:37px}.walking .identity h1{margin:0}
-@media(max-width:950px){header .identity{gap:6px}.identity svg{width:37px;height:41px}}
+.walking header>div:first-child,.walking #hint{background:#fffef8da;padding:8px 14px;border-radius:10px}.walking h1{font-size:21px}.walking small{display:none}@media(max-width:850px){.walking header>div:first-child{display:none}} .identity h1{display:flex;align-items:center;gap:.22em}.identity svg{width:.95em;height:1.03em;flex:none}.walking .identity h1{margin:0}
 </style>
 <header><div class=identity>
-<svg viewBox="0 0 72 78" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<div><h1>Shakespeare Road<svg viewBox="0 0 72 78" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
  <g stroke="#352e28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2">
   <path fill="#59392c" d="M14 58Q3 54 9 47C0 41 11 35 9 29Q9 12 23 10C30 1 49 3 54 11Q65 15 64 31Q70 38 64 43Q72 51 60 55Q49 64 14 58Z"/>
   <path fill="#fffdf2" d="M14 50C0 52 4 63 14 62C9 71 22 74 25 67C23 76 35 77 36 69C40 78 50 75 48 68C55 75 65 68 59 62C71 62 70 52 57 49Z"/>
@@ -21,7 +20,7 @@
   <path fill="none" stroke-width="1.6" d="M33 52Q36 55 39 52"/>
   <circle cx="13" cy="47" r="2.7" fill="none" stroke="#e5af39"/>
  </g>
-</svg><div><h1>Shakespeare Road</h1><small>3D walkthrough &nbsp; · &nbsp; 80.7 m²</small></div></div>
+</svg></h1><small>3D walkthrough &nbsp; · &nbsp; 80.7 m²</small></div></div>
 <nav id=modes><button>Both floors</button><button>First</button><button>Second</button><button>Stacked</button></nav>
 <div class=row><button id=info>Accuracy</button></div></header>
 <div id=pins></div><div id=tools><button title="Zoom in" id=plus>+</button><button title="Zoom out" id=minus>−</button><button title="Top view" id=topView>⊞</button><button title="Reset view" id=reset>↺</button></div>
